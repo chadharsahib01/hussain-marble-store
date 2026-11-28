@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Factory Visit, Measurement & Custom Order | Hussain Marble Factory</title>
+<meta name="description" content="Book a factory visit, onsite measurement, custom 4x4 marble medallion, cutting/polishing service, or local delivery in Mor Khunda, Bucheki, Manawala & Nankana Sahib.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪨</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+  --primary:#1a1a1a;
+  --secondary:#8B6914;
+  --secondary-light:#A67C1A;
+  --accent:#8b7355;
+  --bg:#ffffff;
+  --bg-alt:#f8f6f3;
+  --text:#2c2c2c;
+  --text-light:#6b6b6b;
+  --border:#e5e5e5;
+  --shadow:0 4px 20px rgba(0,0,0,0.08);
+  --shadow-lg:0 10px 40px rgba(0,0,0,0.12);
+}
+[data-theme="dark"]{
+  --primary:#0a0a0a;
+  --bg:#0a0a0a;
+  --bg-alt:#141414;
+  --text:#e8e8e8;
+  --text-light:#a0a0a0;
+  --border:#2a2a2a;
+  --shadow:0 4px 20px rgba(0,0,0,0.3);
+  --shadow-lg:0 10px 40px rgba(0,0,0,0.5);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;transition:background 0.3s,color 0.3s;}
+body.urdu{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;}
+body.urdu h1,body.urdu h2,body.urdu h3,body.urdu h4{font-family:'Noto Nastaliq Urdu',serif;}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;line-height:1.2;}
+a{text-decoration:none;color:inherit;}
+.container{max-width:1280px;margin:0 auto;padding:0 1.5rem;}
+
+/* TOP BAR */
+.top-bar{background:var(--primary);color:#fff;padding:0.6rem 0;font-size:0.8rem;border-bottom:1px solid rgba(139,105,20,0.3);}
+.top-bar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;}
+.top-bar-left{display:flex;gap:1.5rem;align-items:center;}
+.top-bar-left span{display:flex;align-items:center;gap:0.5rem;}
+.top-bar-left i{color:var(--secondary);}
+.top-bar-right{display:flex;gap:1rem;align-items:center;}
+.top-bar-right a{color:#fff;transition:color 0.3s;}
+.top-bar-right a:hover{color:var(--secondary);}
+
+/* HEADER */
+.header{background:var(--bg);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;transition:all 0.3s;}
+.header.scrolled{box-shadow:var(--shadow);}
+.header .container{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.5rem;}
+.logo{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--text);display:flex;align-items:center;gap:0.5rem;}
+.logo .gold{color:var(--secondary);}
+.logo-sub{font-size:0.7rem;color:var(--text-light);letter-spacing:0.2em;text-transform:uppercase;margin-top:-0.3rem;}
+
+.nav{display:flex;gap:1.6rem;align-items:center;}
+.nav a{font-size:0.9rem;font-weight:500;color:var(--text);position:relative;transition:color 0.3s;}
+.nav a:hover,.nav a.active{color:var(--secondary);}
+.nav a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:var(--secondary);transition:width 0.3s;}
+.nav a:hover::after,.nav a.active::after{width:100%;}
+
+.header-actions{display:flex;gap:0.8rem;align-items:center;}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.3s;font-size:1rem;}
+.icon-btn:hover{background:var(--secondary);color:#fff;border-color:var(--secondary);}
+.lang-btn{padding:0.5rem 1rem;border-radius:20px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;transition:all 0.3s;}
+.lang-btn:hover{background:var(--secondary);color:#fff;border-color:var(--secondary);}
+.quote-btn{padding:0.7rem 1.3rem;background:var(--secondary);color:#fff;border:none;border-radius:4px;font-size:0.8rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;transition:all 0.3s;}
+.quote-btn:hover{background:var(--secondary-light);transform:translateY(-2px);box-shadow:var(--shadow);}
+.menu-toggle{display:none;background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer;}
+
+/* MOBILE MENU */
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--bg);z-index:999;flex-direction:column;padding:2rem;overflow-y:auto;}
+.mobile-menu.active{display:flex;}
+.mobile-menu-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;}
+.mobile-menu a{font-size:1.3rem;padding:1rem 0;border-bottom:1px solid var(--border);color:var(--text);font-family:'Playfair Display',serif;}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--secondary);}
+
+/* PAGE HERO */
+.page-hero{background:linear-gradient(135deg,#1a1a1a,#2c2416,#1a1a1a);color:#fff;padding:4.5rem 0;text-align:center;position:relative;border-bottom:3px solid var(--secondary);}
+.page-tag{display:inline-block;color:var(--secondary);font-size:0.8rem;letter-spacing:0.3em;text-transform:uppercase;margin-bottom:1rem;font-weight:600;}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:1rem;}
+.page-hero h1 .highlight{color:var(--secondary);}
+.page-hero p{color:rgba(255,255,255,0.85);max-width:680px;margin:0 auto;font-size:1.05rem;}
+
+/* SERVICE QUICK SELECT CARDS */
+.section{padding:4.5rem 0;}
+.service-pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-bottom:3.5rem;}
+.service-pill{background:var(--bg-alt);border:2px solid var(--border);border-radius:8px;padding:1.5rem;cursor:pointer;transition:all 0.3s;text-align:left;}
+body.urdu .service-pill{text-align:right;}
+.service-pill:hover,.service-pill.selected{border-color:var(--secondary);background:var(--bg);transform:translateY(-4px);box-shadow:var(--shadow);}
+.service-pill i{font-size:1.6rem;color:var(--secondary);margin-bottom:0.8rem;display:block;}
+.service-pill h3{font-size:1.1rem;margin-bottom:0.4rem;color:var(--text);}
+.service-pill p{font-size:0.85rem;color:var(--text-light);line-height:1.5;}
+
+/* BOOKING LAYOUT */
+.booking-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:start;}
+.booking-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:2.5rem;box-shadow:var(--shadow);}
+.booking-card h2{font-size:1.8rem;margin-bottom:0.5rem;}
+.booking-card .sub{color:var(--text-light);font-size:0.95rem;margin-bottom:2rem;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+.form-group{margin-bottom:1.4rem;}
+.form-group label{display:block;font-size:0.85rem;font-weight:600;margin-bottom:0.5rem;color:var(--text);}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:0.9rem 1rem;background:var(--bg-alt);border:1px solid var(--border);border-radius:6px;color:var(--text);font-size:0.95rem;font-family:inherit;transition:border-color 0.3s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--secondary);}
+.form-group textarea{resize:vertical;min-height:100px;}
+
+.btn{padding:1rem 1.8rem;font-size:0.85rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;border:none;border-radius:6px;cursor:pointer;transition:all 0.3s;display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;}
+.btn-primary{background:var(--secondary);color:#fff;width:100%;}
+.btn-primary:hover{background:var(--secondary-light);transform:translateY(-2px);box-shadow:0 8px 25px rgba(139,105,20,0.35);}
+.btn-whatsapp{background:#25D366;color:#fff;width:100%;margin-top:0.8rem;}
+.btn-whatsapp:hover{background:#20bd5a;transform:translateY(-2px);}
+
+/* CONFIRMATION TICKET */
+.ticket-box{display:none;background:var(--bg-alt);border:2px dashed var(--secondary);border-radius:10px;padding:2rem;margin-top:1.5rem;}
+.ticket-box.active{display:block;}
+.ticket-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:1rem;margin-bottom:1rem;}
+.ticket-badge{background:#27ae60;color:#fff;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;}
+.ticket-details p{font-size:0.92rem;margin-bottom:0.5rem;}
+
+/* SIDEBAR */
+.info-panel{background:var(--bg-alt);border:1px solid var(--border);border-radius:10px;padding:2rem;margin-bottom:1.5rem;}
+.info-panel h3{font-size:1.35rem;margin-bottom:1rem;color:var(--text);}
+.step-item{display:flex;gap:1rem;margin-bottom:1.2rem;align-items:flex-start;}
+.step-num{width:32px;height:32px;border-radius:50%;background:var(--secondary);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;}
+.info-list{list-style:none;}
+.info-list li{display:flex;gap:0.8rem;padding:0.8rem 0;border-bottom:1px solid var(--border);font-size:0.92rem;align-items:flex-start;}
+.info-list li:last-child{border-bottom:none;}
+.info-list i{color:var(--secondary);margin-top:0.25rem;width:18px;}
+.open-badge{display:inline-block;padding:0.2rem 0.7rem;background:#27ae60;color:#fff;font-size:0.7rem;font-weight:700;border-radius:20px;margin-left:0.4rem;}
+.closed-badge{display:inline-block;padding:0.2rem 0.7rem;background:#c0392b;color:#fff;font-size:0.7rem;font-weight:700;border-radius:20px;margin-left:0.4rem;}
+.map-box{border-radius:8px;overflow:hidden;aspect-ratio:16/9;margin-top:1rem;border:1px solid var(--border);}
+.map-box iframe{width:100%;height:100%;border:0;}
+
+/* FOOTER */
+.footer{background:var(--primary);color:#fff;padding:4rem 0 2rem;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;}
+.footer-brand .logo{color:#fff;margin-bottom:1rem;}
+.footer-brand p{color:rgba(255,255,255,0.7);margin-bottom:1.5rem;line-height:1.7;}
+.footer-social{display:flex;gap:0.8rem;}
+.footer-social a{width:44px;height:44px;border:1px solid rgba(255,255,255,0.2);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:all 0.3s;font-size:1.1rem;}
+.footer-social a:hover{background:var(--secondary);border-color:var(--secondary);transform:translateY(-3px);}
+.footer-col h4{font-size:1rem;margin-bottom:1.5rem;color:var(--secondary);letter-spacing:0.1em;text-transform:uppercase;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:0.8rem;}
+.footer-col ul a{color:rgba(255,255,255,0.7);font-size:0.9rem;transition:all 0.3s;}
+.footer-col ul a:hover{color:var(--secondary);padding-left:5px;}
+.footer-bottom{padding-top:2rem;border-top:1px solid rgba(255,255,255,0.1);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:rgba(255,255,255,0.6);font-size:0.85rem;}
+
+/* FLOATING */
+.fab{position:fixed;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;z-index:999;transition:all 0.3s;box-shadow:0 5px 20px rgba(0,0,0,0.3);border:none;cursor:pointer;}
+.fab:hover{transform:scale(1.15);}
+.fab-whatsapp{bottom:1.5rem;left:1.5rem;background:#25D366;color:#fff;}
+.fab-call{bottom:6rem;left:1.5rem;background:#3498db;color:#fff;font-size:1.3rem;}
+.fab-admin{bottom:1.5rem;right:1.5rem;background:var(--secondary);color:#fff;}
+
+@media(max-width:968px){
+  .nav,.quote-btn{display:none;}
+  .menu-toggle{display:block;}
+  .booking-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem;}
+  .top-bar-left{flex-direction:column;align-items:flex-start;gap:0.3rem;}
+}
+@media(max-width:600px){
+  .form-row,.footer-grid{grid-template-columns:1fr;}
+  .booking-card{padding:1.5rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <span><i class="fas fa-phone"></i><a href="tel:+923044847750" style="color:#fff;">0304 4847750</a></span>
+      <span><i class="fas fa-envelope"></i>info@hussainmarble.store</span>
+      <span><i class="fas fa-map-marker-alt"></i>Bypass Head Balloki Road, Mor Khunda</span>
+    </div>
+    <div class="top-bar-right">
+      <a href="https://www.facebook.com/HussainMarbleFactory/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/923044847750" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <div>
+        <div>HUSSAIN <span class="gold">MARBLE</span></div>
+        <div class="logo-sub">Factory Since 2010</div>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#services">Services</a>
+      <a href="bookings.html" class="active">Bookings</a>
+      <a href="blog.html">Blog</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" onclick="toggleLang()" id="langBtn" aria-label="Switch language">اردو</button>
+      <button class="icon-btn" onclick="toggleTheme()" id="themeBtn" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      <a href="index.html#contact" class="quote-btn">Get Quote</a>
+      <button class="menu-toggle" onclick="document.getElementById('mobileMenu').classList.add('active')" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <div class="logo">HUSSAIN <span class="gold">MARBLE</span></div>
+    <button onclick="document.getElementById('mobileMenu').classList.remove('active')" style="background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer;" aria-label="Close menu"><i class="fas fa-times"></i></button>
+  </div>
+  <a href="index.html#home">Home</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#collections">Collections</a>
+  <a href="index.html#gallery">Gallery</a>
+  <a href="index.html#services">Services</a>
+  <a href="bookings.html" class="active">Bookings</a>
+  <a href="blog.html">Blog</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-tag" id="heroTag">Direct Factory Scheduling</div>
+    <h1 id="heroTitle">Book a Visit, Measurement or <span class="highlight">Custom Order</span></h1>
+    <p id="heroDesc">Schedule a live stock inspection at our Mor Khunda yard, book on-site site measurement, or place an order for custom 4x4 marble flower medallions &amp; gypsum ceiling tiles.</p>
+  </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="section">
+  <div class="container">
+    <!-- QUICK TYPE SELECTOR -->
+    <div class="service-pills" id="servicePills">
+      <div class="service-pill selected" onclick="selectType('Factory Visit & Live Stock Inspection', this)">
+        <i class="fas fa-warehouse"></i>
+        <h3>Factory Yard Visit</h3>
+        <p>Inspect marble slabs, granite &amp; gypsum tiles in person at Mor Khunda.</p>
+      </div>
+      <div class="service-pill" onclick="selectType('On-Site Measurement & Consultation', this)">
+        <i class="fas fa-ruler-combined"></i>
+        <h3>Site Measurement</h3>
+        <p>Our team visits your house or plaza for accurate Sq.Ft. measurement.</p>
+      </div>
+      <div class="service-pill" onclick="selectType('Custom 4x4 Marble Flower (Rs. 9,000) / Stone Pool', this)">
+        <i class="fas fa-gem"></i>
+        <h3>4x4 Marble Phool / Pool</h3>
+        <p>Book custom-crafted 4x4 marble flower medallions (Rs. 9,000) or stone pools.</p>
+      </div>
+      <div class="service-pill" onclick="selectType('Cutting, Polishing & Installation Service', this)">
+        <i class="fas fa-cut"></i>
+        <h3>Cutting &amp; Polishing</h3>
+        <p>Schedule precision stone cutting, mirror polishing, or expert installation.</p>
+      </div>
+      <div class="service-pill" onclick="selectType('Bulk Delivery Slot', this)">
+        <i class="fas fa-truck"></i>
+        <h3>Local Delivery Slot</h3>
+        <p>Book fast delivery to Mor Khunda, Bucheki, Manawala &amp; Mandi Faizabad.</p>
+      </div>
+    </div>
+
+    <div class="booking-grid">
+      <!-- FORM -->
+      <div class="booking-card">
+        <h2 id="formHeading">Complete Your Booking</h2>
+        <p class="sub" id="formSub">Fill in your details below. You will receive instant confirmation and a direct WhatsApp slip.</p>
+
+        <form name="bookings" method="POST" data-netlify="true" id="bookingForm">
+          <input type="hidden" name="form-name" value="bookings">
+          
+          <div class="form-group">
+            <label for="bookingType">Select Service / Booking Type *</label>
+            <select id="bookingType" name="bookingType" required>
+              <option value="Factory Visit & Live Stock Inspection">Factory Visit &amp; Live Stock Inspection</option>
+              <option value="On-Site Measurement & Consultation">On-Site Measurement &amp; Consultation</option>
+              <option value="Custom 4x4 Marble Flower (Rs. 9,000) / Stone Pool">Custom 4x4 Marble Flower (Rs. 9,000) / Stone Pool</option>
+              <option value="Cutting, Polishing & Installation Service">Cutting, Polishing &amp; Installation Service</option>
+              <option value="Bulk Delivery Slot">Bulk Delivery Slot</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custName">Your Full Name *</label>
+              <input type="text" id="custName" name="name" placeholder="e.g. Muhammad Aslam" required>
+            </div>
+            <div class="form-group">
+              <label for="custPhone">Phone / WhatsApp Number *</label>
+              <input type="tel" id="custPhone" name="phone" placeholder="e.g. 0300 1234567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="custArea">Area / Location *</label>
+              <select id="custArea" name="area" required>
+                <option value="Mor Khunda">Mor Khunda</option>
+                <option value="Bucheki">Bucheki</option>
+                <option value="Manawala">Manawala</option>
+                <option value="Mandi Faizabad">Mandi Faizabad</option>
+                <option value="Surab Kalan / Surab Khurd">Surab Kalan / Surab Khurd</option>
+                <option value="Nankana Sahib City">Nankana Sahib City</option>
+                <option value="Other Surrounding Area">Other Surrounding Area</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="custRole">Customer Type</label>
+              <select id="custRole" name="customerType">
+                <option value="Homeowner">Homeowner (Ghar ke liye)</option>
+                <option value="Contractor / Mistri">Contractor / Thekedar</option>
+                <option value="Builder / Commercial">Builder / Commercial Project</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookingDate">Preferred Date *</label>
+              <input type="date" id="bookingDate" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="bookingTime">Preferred Time Slot *</label>
+              <select id="bookingTime" name="timeSlot" required>
+                <option value="Morning (7:00 AM - 10:00 AM)">Morning (7:00 AM – 10:00 AM)</option>
+                <option value="Midday (10:00 AM - 1:00 PM)" selected>Midday (10:00 AM – 1:00 PM)</option>
+                <option value="Afternoon (1:00 PM - 5:00 PM)">Afternoon (1:00 PM – 5:00 PM)</option>
+                <option value="Evening (5:00 PM - 7:30 PM)">Evening (5:00 PM – 7:30 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="projectDetails">Material &amp; Project Details (Optional)</label>
+            <textarea id="projectDetails" name="details" placeholder="e.g. 1200 sq.ft Ziarat White marble + 80 gypsum ceiling tiles + 1 custom 4x4 marble phool..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-calendar-check"></i> Confirm Booking &amp; Send WhatsApp
+          </button>
+        </form>
+
+        <!-- INSTANT CONFIRMATION TICKET -->
+        <div class="ticket-box" id="ticketBox">
+          <div class="ticket-header">
+            <div>
+              <strong style="font-size:1.1rem;color:var(--secondary);" id="ticketId">BOOKING #HMF-101</strong>
+              <div style="font-size:0.8rem;color:var(--text-light);">Hussain Marble Factory, Mor Khunda</div>
+            </div>
+            <span class="ticket-badge">CONFIRMED</span>
+          </div>
+          <div class="ticket-details" id="ticketDetails"></div>
+          <a href="#" id="ticketWaBtn" target="_blank" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Open WhatsApp Confirmation
+          </a>
+        </div>
+      </div>
+
+      <!-- SIDEBAR INFO -->
+      <div>
+        <div class="info-panel">
+          <h3>How Online Booking Works</h3>
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div>
+              <strong>Choose Service &amp; Slot</strong>
+              <p style="font-size:0.85rem;color:var(--text-light);">Select factory visit, site measurement, or custom order with your preferred date.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div>
+              <strong>Instant WhatsApp Slip</strong>
+              <p style="font-size:0.85rem;color:var(--text-light);">Your booking details are sent directly to Proprietor Ali Raza &amp; Raja Ijaz Hussain.</p>
+            </div>
+          </div>
+          <div class="step-item" style="margin-bottom:0;">
+            <div class="step-num">3</div>
+            <div>
+              <strong>Priority Factory Service</strong>
+              <p style="font-size:0.85rem;color:var(--text-light);">Skip waiting time—our team prepares samples, measurement tools, or loading in advance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel">
+          <h3>Factory Hours &amp; Direct Contact</h3>
+          <ul class="info-list">
+            <li><i class="fas fa-clock"></i><span>Sat – Thu: 7:00 AM – 5:00 PM <span id="openBadge"></span></span></li>
+            <li><i class="fas fa-phone"></i><span><strong>0304 4847750</strong> (Raja Muhammad Ijaz Hussain)<br><strong>0308 4472182</strong> (Ali Raza Chaddar)</span></li>
+            <li><i class="fas fa-map-marker-alt"></i><span>Bypass Head Balloki Road (7RX3+PX6), Mor Khunda, District Nankana Sahib</span></li>
+          </ul>
+          <div class="map-box">
+            <iframe src="https://www.google.com/maps?q=Mor+Khunda,Nankana+Sahib,Punjab,Pakistan&output=embed" loading="lazy" title="Hussain Marble Factory Location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">HUSSAIN <span class="gold">MARBLE</span></div>
+        <p>Premium natural stone &amp; A-grade gypsum ceiling supplier, crafted with passion since 2010.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/HussainMarbleFactory/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/923044847750" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#collections">Collections</a></li>
+          <li><a href="bookings.html">Online Bookings</a></li>
+          <li><a href="blog.html">Blog &amp; Guides</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Marble &amp; Granite Supply</a></li>
+          <li><a href="index.html#services">Cutting &amp; Polishing</a></li>
+          <li><a href="index.html#services">Gypsum Ceiling Tiles</a></li>
+          <li><a href="index.html#services">Local Delivery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+923044847750">0304 4847750</a></li>
+          <li><a href="tel:+923084472182">0308 4472182</a></li>
+          <li><a href="mailto:info@hussainmarble.store">info@hussainmarble.store</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Hussain Marble Factory. All rights reserved.</span>
+      <span>Bypass Head Balloki Road, Mor Khunda, District Nankana Sahib</span>
+    </div>
+  </div>
+</footer>
+
+<a href="/admin/" class="fab fab-admin" title="Admin Panel" aria-label="Admin Panel"><i class="fas fa-cog"></i></a>
+<a href="https://wa.me/923044847750?text=Hello%20Hussain%20Marble%20Factory!%20I%20want%20to%20book%20a%20visit." target="_blank" class="fab fab-whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+923044847750" class="fab fab-call" aria-label="Call Us"><i class="fas fa-phone"></i></a>
+
+<script>
+// Set default date to tomorrow
+const dateInput = document.getElementById('bookingDate');
+if(dateInput){
+  const today = new Date();
+  const yyyy = today.getFullYear();
+  const mm = String(today.getMonth()+1).padStart(2,'0');
+  const dd = String(today.getDate()).padStart(2,'0');
+  dateInput.min = `${yyyy}-${mm}-${dd}`;
+  const tomorrow = new Date(today);
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  dateInput.value = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth()+1).padStart(2,'0')}-${String(tomorrow.getDate()).padStart(2,'0')}`;
+}
+
+// Card selection sync with dropdown
+function selectType(val, el){
+  document.querySelectorAll('.service-pill').forEach(p => p.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('bookingType').value = val;
+}
+document.getElementById('bookingType').addEventListener('change', function(){
+  const val = this.value;
+  document.querySelectorAll('.service-pill').forEach(p => {
+    p.classList.toggle('selected', p.getAttribute('onclick').includes(val));
+  });
+});
+
+// Handle Form Submit -> Netlify + WhatsApp + Ticket
+document.getElementById('bookingForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const fd = new FormData(this);
+  const type = fd.get('bookingType');
+  const name = fd.get('name');
+  const phone = fd.get('phone');
+  const area = fd.get('area');
+  const role = fd.get('customerType');
+  const date = fd.get('date');
+  const timeSlot = fd.get('timeSlot');
+  const details = fd.get('details') || 'Not specified';
+  const refId = 'HMF-' + Math.floor(1000 + Math.random() * 9000);
+
+  // Submit silently to Netlify Forms
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams(fd).toString()
+  }).catch(() => {});
+
+  const waText = `*NEW BOOKING - HUSSAIN MARBLE FACTORY*\n` +
+    `Ref ID: *${refId}*\n` +
+    `Service: *${type}*\n` +
+    `Name: ${name} (${role})\n` +
+    `Phone: ${phone}\n` +
+    `Area: ${area}\n` +
+    `Date & Time: ${date} | ${timeSlot}\n` +
+    `Details: ${details}`;
+
+  const waUrl = `https://wa.me/923044847750?text=${encodeURIComponent(waText)}`;
+
+  // Show confirmation ticket
+  document.getElementById('ticketId').textContent = `BOOKING #${refId}`;
+  document.getElementById('ticketDetails').innerHTML = `
+    <p><strong>Service:</strong> ${type}</p>
+    <p><strong>Customer:</strong> ${name} (${phone})</p>
+    <p><strong>Area:</strong> ${area}</p>
+    <p><strong>Date &amp; Slot:</strong> ${date} — ${timeSlot}</p>
+  `;
+  const waBtn = document.getElementById('ticketWaBtn');
+  waBtn.href = waUrl;
+  document.getElementById('ticketBox').classList.add('active');
+  document.getElementById('ticketBox').scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  window.open(waUrl, '_blank');
+});
+
+// Open/Closed Badge (Sat-Thu 7 AM - 5 PM)
+function updateBadge(){
+  const now = new Date(), day = now.getDay(), hour = now.getHours();
+  const badge = document.getElementById('openBadge');
+  if(!badge) return;
+  const isOpenDay = day !== 5; // Closed Friday or adjust as needed
+  const open = isOpenDay && hour >= 7 && hour < 17;
+  badge.className = open ? 'open-badge' : 'closed-badge';
+  badge.textContent = open ? 'OPEN NOW' : 'CLOSED';
+}
+updateBadge();
+
+// Theme
+function toggleTheme(){
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  const next = current === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('theme', next);
+  const icon = document.querySelector('#themeBtn i');
+  if(icon) icon.className = next === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+}
+const savedTheme = localStorage.getItem('theme');
+if(savedTheme){
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  const icon = document.querySelector('#themeBtn i');
+  if(icon && savedTheme === 'dark') icon.className = 'fas fa-sun';
+}
+
+// Urdu Toggle
+let curLang = 'en';
+const translations = {
+  en: {
+    tag: "Direct Factory Scheduling",
+    title: "Book a Visit, Measurement or <span class='highlight'>Custom Order</span>",
+    desc: "Schedule a live stock inspection at our Mor Khunda yard, book on-site site measurement, or place an order for custom 4x4 marble flower medallions & gypsum ceiling tiles.",
+    heading: "Complete Your Booking",
+    sub: "Fill in your details below. You will receive instant confirmation and a direct WhatsApp slip."
+  },
+  ur: {
+    tag: "براہ راست فیکٹری بکنگ",
+    title: "فیکٹری وزٹ، پیمائش یا <span class='highlight'>کسٹم آرڈر بک کریں</span>",
+    desc: "موڑ کھنڈا یارڈ میں لائیو اسٹاک دیکھنے، سائٹ کی پیمائش کرانے، یا 4x4 کسٹم ماربل پھول اور جپسم سیلنگ ٹائلز کا آرڈر بک کرنے کے لیے فارم پُر کریں۔",
+    heading: "اپنی بکنگ مکمل کریں",
+    sub: "نیچے دی گئی معلومات پُر کریں، آپ کو فوری واٹس ایپ سلپ اور کنفرمیشن مل جائے گی۔"
+  }
+};
+function toggleLang(){
+  curLang = curLang === 'en' ? 'ur' : 'en';
+  document.body.classList.toggle('urdu', curLang === 'ur');
+  document.getElementById('langBtn').textContent = curLang === 'en' ? 'اردو' : 'EN';
+  const t = translations[curLang];
+  document.getElementById('heroTag').textContent = t.tag;
+  document.getElementById('heroTitle').innerHTML = t.title;
+  document.getElementById('heroDesc').textContent = t.desc;
+  document.getElementById('formHeading').textContent = t.heading;
+  document.getElementById('formSub').textContent = t.sub;
+}
+</script>
+</body>
+</html>
