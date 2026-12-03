@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Google AI & Gemini
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://hussainmarble.store/sitemap.xml

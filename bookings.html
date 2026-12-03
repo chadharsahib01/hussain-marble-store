@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Online Booking: Factory Visit, Site Measurement &amp; Custom Orders —
+      Hussain Marble Factory
+    </title>
+    <meta
+      name="description"
+      content="Book a factory yard visit in Mor Khunda, schedule on-site room measurement in Bucheki, Manawala, Mandi Faizabad, or order custom 4x4 marble medallions online."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://hussainmarble.store/bookings.html" />
+    <link
+      rel="alternate"
+      hreflang="en-PK"
+      href="https://hussainmarble.store/bookings.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="ur-PK"
+      href="https://hussainmarble.store/bookings.html"
+    />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪨</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/layout.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://hussainmarble.store/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Online Booking",
+                "item": "https://hussainmarble.store/bookings.html"
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "name": "Factory Yard Visit, Site Measurement & Custom Stone Fabrication Booking",
+            "provider": {
+              "@type": "HomeAndConstructionBusiness",
+              "name": "Hussain Marble Factory",
+              "telephone": "+92-304-4847750"
+            },
+            "areaServed": [
+              "Mor Khunda",
+              "Bucheki",
+              "Manawala",
+              "Mandi Faizabad",
+              "Surab Kalan",
+              "Surab Khurd",
+              "District Nankana Sahib"
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      .booking-types {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.25rem;
+        margin-bottom: 2.5rem;
+      }
+      .b-type-card {
+        background: var(--card-bg);
+        border: 2px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.5rem;
+        cursor: pointer;
+        transition: all 0.25s;
+        text-align: center;
+      }
+      .b-type-card:hover,
+      .b-type-card.selected {
+        border-color: var(--secondary);
+        background: var(--bg-alt);
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+      }
+      .b-type-card i {
+        font-size: 2rem;
+        color: var(--secondary);
+        margin-bottom: 0.75rem;
+      }
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.25rem;
+      }
+      .booking-confirm-box {
+        display: none;
+        background: rgba(39, 174, 96, 0.12);
+        border: 1px solid #27ae60;
+        padding: 1.4rem;
+        border-radius: var(--radius);
+        margin-bottom: 1.5rem;
+      }
+      @media (max-width: 680px) {
+        .form-row-2 {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="shared-header"></div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="page-tag">Zero Wait Time • Priority Scheduling</span>
+          <h1>
+            Online <span class="highlight">Visit &amp; Order Booking</span>
+          </h1>
+          <p>
+            Schedule a live yard inspection in Mor Khunda, book on-site room
+            measurement, or reserve custom 4x4 marble medallions and gypsum
+            ceiling batches.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container" style="max-width: 980px">
+          <div class="section-header" style="margin-bottom: 2rem">
+            <span class="section-tag">Step 1: Choose Service Type</span>
+            <h2 class="section-title">
+              What Would You Like To <span class="highlight">Book?</span>
+            </h2>
+          </div>
+
+          <div class="booking-types" id="bookingTypeCards">
+            <div
+              class="b-type-card selected"
+              onclick="
+                selectBookingType(
+                  'Factory Yard Visit & Live Stock Inspection',
+                  this,
+                )
+              "
+            >
+              <i class="fas fa-warehouse"></i>
+              <h3>Factory Yard Visit</h3>
+              <p
+                style="
+                  font-size: 0.86rem;
+                  color: var(--text-light);
+                  margin-top: 0.4rem;
+                "
+              >
+                Inspect Ziarat White marble slabs, granite &amp; gypsum racks in
+                person at Mor Khunda.
+              </p>
+            </div>
+            <div
+              class="b-type-card"
+              onclick="
+                selectBookingType('On-Site Room & Ceiling Measurement', this)
+              "
+            >
+              <i class="fas fa-ruler-combined"></i>
+              <h3>Site Measurement</h3>
+              <p
+                style="
+                  font-size: 0.86rem;
+                  color: var(--text-light);
+                  margin-top: 0.4rem;
+                "
+              >
+                Request our team to measure your floors, stairs, kitchen top, or
+                ceiling on site.
+              </p>
+            </div>
+            <div
+              class="b-type-card"
+              onclick="
+                selectBookingType(
+                  'Custom Order (4x4 Marble Flower / Bulk Dispatch)',
+                  this,
+                )
+              "
+            >
+              <i class="fas fa-gem"></i>
+              <h3>Custom Order / Dispatch</h3>
+              <p
+                style="
+                  font-size: 0.86rem;
+                  color: var(--text-light);
+                  margin-top: 0.4rem;
+                "
+              >
+                Reserve a 4x4 marble flower (Rs. 9,000), 4x4 stone pool, or bulk
+                delivery slot.
+              </p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3 style="margin-bottom: 0.4rem">
+              Step 2: Enter Your Booking Details
+            </h3>
+            <p
+              style="
+                color: var(--text-light);
+                font-size: 0.9rem;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Factory Working Hours:
+              <strong>Saturday – Thursday, 7:00 AM – 5:00 PM</strong> (Closed on
+              Fridays).
+            </p>
+
+            <div class="booking-confirm-box" id="bookingSuccessBox">
+              <h4 style="color: #27ae60; margin-bottom: 0.4rem">
+                <i class="fas fa-check-circle"></i> Booking Slot Submitted!
+              </h4>
+              <p style="font-size: 0.92rem; margin-bottom: 0.9rem">
+                Your request has been saved. Click the button below if WhatsApp
+                did not open automatically to confirm instantly with Ali Raza
+                Chaddar.
+              </p>
+              <a
+                href="#"
+                id="manualWaConfirm"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-wa"
+                ><i class="fab fa-whatsapp"></i> Confirm on WhatsApp Now</a
+              >
+            </div>
+
+            <form
+              id="bookingForm"
+              name="factory-booking"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+            >
+              <input type="hidden" name="form-name" value="factory-booking" />
+              <p style="display: none">
+                <label>Do not fill: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-group">
+                <label for="bServiceType">Selected Booking Type *</label>
+                <input
+                  type="text"
+                  id="bServiceType"
+                  name="booking_type"
+                  value="Factory Yard Visit & Live Stock Inspection"
+                  readonly
+                  style="font-weight: 600; color: var(--secondary)"
+                />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="bName">Full Name *</label>
+                  <input
+                    type="text"
+                    id="bName"
+                    name="customer_name"
+                    placeholder="e.g. Haji Muhammad Tariq"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="bPhone">Phone / WhatsApp Number *</label>
+                  <input
+                    type="tel"
+                    id="bPhone"
+                    name="phone"
+                    placeholder="e.g. 0300 1234567"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="bArea">Site / Delivery Area *</label>
+                  <select id="bArea" name="area" required>
+                    <option value="Mor Khunda">Mor Khunda</option>
+                    <option value="Bucheki">Bucheki</option>
+                    <option value="Manawala">Manawala</option>
+                    <option value="Mandi Faizabad">Mandi Faizabad</option>
+                    <option value="Surab Kalan">Surab Kalan</option>
+                    <option value="Surab Khurd">Surab Khurd</option>
+                    <option value="Head Balloki / Nankana Sahib">
+                      Head Balloki / District Nankana Sahib
+                    </option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bRole">Customer Category</label>
+                  <select id="bRole" name="customer_role">
+                    <option value="Homeowner">
+                      Homeowner (Ghar Ki Tameer)
+                    </option>
+                    <option value="Contractor / Thekedar">
+                      Contractor / Thekedar
+                    </option>
+                    <option value="Builder / Commercial">
+                      Builder / Commercial Plaza
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="bDate">Preferred Date (Sat – Thu) *</label>
+                  <input
+                    type="date"
+                    id="bDate"
+                    name="preferred_date"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="bTime">Preferred Time Slot *</label>
+                  <select id="bTime" name="preferred_time" required>
+                    <option value="Morning (7:30 AM – 10:30 AM)">
+                      Morning (7:30 AM – 10:30 AM)
+                    </option>
+                    <option value="Midday (11:00 AM – 2:00 PM)">
+                      Midday (11:00 AM – 2:00 PM)
+                    </option>
+                    <option value="Afternoon (2:30 PM – 4:45 PM)">
+                      Afternoon (2:30 PM – 4:45 PM)
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bNotes"
+                  >Project Details / Required Materials *</label
+                >
+                <textarea
+                  id="bNotes"
+                  name="notes"
+                  placeholder="Mention approximate area (sq.ft) or items needed (e.g., Ziarat White marble, Black &amp; Gold granite, 2x2 gypsum ceiling tiles, or 4x4 marble medallion)..."
+                  required
+                ></textarea>
+              </div>
+
+              <div style="display: flex; gap: 1rem; flex-wrap: wrap">
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  style="flex: 1; min-width: 220px"
+                >
+                  <i class="fas fa-calendar-check"></i> Confirm Booking &amp;
+                  Open WhatsApp
+                </button>
+                <a
+                  href="https://wa.me/923044847750?text=Assalam-o-Alaikum!%20Mujhe%20live%20WhatsApp%20video%20call%20par%20marble%20aur%20gypsum%20stock%20dekhna%20hai."
+                  target="_blank"
+                  rel="noopener"
+                  class="btn btn-wa"
+                  style="flex: 1; min-width: 220px"
+                >
+                  <i class="fas fa-video"></i> Book Live Video Yard Tour
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="shared-footer"></div>
+
+    <script>
+      function selectBookingType(label, cardEl) {
+        document
+          .querySelectorAll(".b-type-card")
+          .forEach((c) => c.classList.remove("selected"));
+        cardEl.classList.add("selected");
+        document.getElementById("bServiceType").value = label;
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const dateInput = document.getElementById("bDate");
+        if (dateInput) {
+          const today = new Date().toISOString().split("T")[0];
+          dateInput.min = today;
+          dateInput.value = today;
+        }
+
+        const form = document.getElementById("bookingForm");
+        if (form) {
+          form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const fd = new FormData(form);
+
+            try {
+              await fetch("/", {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/x-www-form-urlencoded",
+                },
+                body: new URLSearchParams(fd).toString(),
+              });
+            } catch (err) {}
+
+            const msg = encodeURIComponent(
+              `Assalam-o-Alaikum Hussain Marble Factory!\n` +
+                `*NEW WEBSITE BOOKING*\n` +
+                `• Type: ${fd.get("booking_type")}\n` +
+                `• Name: ${fd.get("customer_name")} (${fd.get("customer_role")})\n` +
+                `• Phone: ${fd.get("phone")}\n` +
+                `• Area: ${fd.get("area")}\n` +
+                `• Date & Time: ${fd.get("preferred_date")} | ${fd.get("preferred_time")}\n` +
+                `• Details: ${fd.get("notes")}`,
+            );
+            const waUrl = `https://wa.me/923044847750?text=${msg}`;
+            document.getElementById("manualWaConfirm").href = waUrl;
+            document.getElementById("bookingSuccessBox").style.display =
+              "block";
+            window.open(waUrl, "_blank");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

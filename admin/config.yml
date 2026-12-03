@@ -1,0 +1,226 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+publish_mode: simple
+
+collections:
+  - name: "site_data"
+    label: "Website Content"
+    files:
+      - name: "homepage"
+        label: "Homepage Content & Rates"
+        file: "data.json"
+        format: json
+        fields:
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Subtitle", name: "subtitle", widget: "string" }
+              - { label: "Title", name: "title", widget: "text" }
+              - { label: "Description", name: "desc", widget: "text" }
+              - {
+                  label: "Hero Background Image",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+          - label: "About Section"
+            name: "about"
+            widget: "object"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Paragraph 1", name: "text1", widget: "text" }
+              - { label: "Paragraph 2", name: "text2", widget: "text" }
+              - {
+                  label: "About Image",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+          - label: "Before & After Polishing Slider"
+            name: "beforeAfter"
+            widget: "object"
+            fields:
+              - {
+                  label: "Before Polishing Photo",
+                  name: "beforeImage",
+                  widget: "image",
+                  required: false,
+                }
+              - {
+                  label: "After Polishing Photo",
+                  name: "afterImage",
+                  widget: "image",
+                  required: false,
+                }
+              - {
+                  label: "Before Fallback Gradient",
+                  name: "beforeColor",
+                  widget: "string",
+                  required: false,
+                }
+              - {
+                  label: "After Fallback Gradient",
+                  name: "afterColor",
+                  widget: "string",
+                  required: false,
+                }
+          - label: "Collections"
+            name: "collections"
+            widget: "list"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Type", name: "type", widget: "string" }
+              - {
+                  label: "Price (e.g. Rs. 180/sqft)",
+                  name: "price",
+                  widget: "string",
+                }
+              - {
+                  label: "Description",
+                  name: "desc",
+                  widget: "text",
+                  required: false,
+                }
+              - {
+                  label: "Photo",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+              - {
+                  label: "Fallback Gradient",
+                  name: "color",
+                  widget: "string",
+                  required: false,
+                }
+          - label: "Best Seller Products"
+            name: "products"
+            widget: "list"
+            fields:
+              - { label: "Product Name", name: "name", widget: "string" }
+              - { label: "Category", name: "type", widget: "string" }
+              - {
+                  label: "Size / SKU (e.g. 2x4 Ft / 18mm)",
+                  name: "sku",
+                  widget: "string",
+                }
+              - {
+                  label: "Badge (e.g. Top Seller)",
+                  name: "badge",
+                  widget: "string",
+                }
+              - { label: "Price", name: "price", widget: "string" }
+              - { label: "Description", name: "desc", widget: "text" }
+              - {
+                  label: "Photo",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+              - {
+                  label: "Fallback Gradient",
+                  name: "color",
+                  widget: "string",
+                  required: false,
+                }
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {
+                  label: "Icon Class (e.g. fas fa-cut)",
+                  name: "icon",
+                  widget: "string",
+                }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "desc", widget: "text" }
+          - label: "Project Gallery"
+            name: "gallery"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - {
+                  label: "Category / Location",
+                  name: "category",
+                  widget: "string",
+                }
+              - {
+                  label: "Project Photo",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+              - {
+                  label: "Fallback Gradient",
+                  name: "color",
+                  widget: "string",
+                  required: false,
+                }
+          - label: "Testimonials"
+            name: "testimonials"
+            widget: "list"
+            fields:
+              - { label: "Quote", name: "quote", widget: "text" }
+              - { label: "Author", name: "author", widget: "string" }
+              - { label: "Role / City", name: "role", widget: "string" }
+          - label: "Contact Info"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Primary Phone", name: "phone", widget: "string" }
+              - {
+                  label: "Secondary Phone",
+                  name: "phoneSecondary",
+                  widget: "string",
+                  required: false,
+                }
+              - { label: "Email", name: "email", widget: "string" }
+
+  - name: "blog_data"
+    label: "Blog & Guides"
+    files:
+      - name: "blog_posts"
+        label: "Manage Blog Articles"
+        file: "blog-data.json"
+        format: json
+        fields:
+          - label: "Blog Posts"
+            name: "posts"
+            widget: "list"
+            fields:
+              - { label: "Article Title", name: "title", widget: "string" }
+              - { label: "URL Slug", name: "slug", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options:
+                  - "Rates & Buying Guides"
+                  - "Gypsum Ceiling"
+                  - "Craftsmanship & Projects"
+                  - "Marble & Granite"
+              - { label: "Publish Date", name: "date", widget: "string" }
+              - {
+                  label: "Read Time",
+                  name: "readTime",
+                  widget: "string",
+                  default: "3 min read",
+                }
+              - {
+                  label: "Cover Photo",
+                  name: "image",
+                  widget: "image",
+                  required: false,
+                }
+              - { label: "Short SEO Summary", name: "summary", widget: "text" }
+              - {
+                  label: "Full Article Content",
+                  name: "content",
+                  widget: "text",
+                }

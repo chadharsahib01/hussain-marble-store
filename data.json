@@ -1,0 +1,190 @@
+{
+  "hero": {
+    "subtitle": "Premium Marble, Granite & Gypsum Supplier in Nankana Sahib District",
+    "title": "Floor-to-Ceiling Perfection with Hussain Marble Factory",
+    "desc": "Established in 2010 in Mor Khunda, we manufacture and supply natural marble, high-grade granite, ceramic tiles, custom 4x4 marble medallions, and A-grade gypsum ceiling tiles at direct factory rates.",
+    "image": ""
+  },
+  "about": {
+    "title": "About Hussain Marble Factory",
+    "text1": "Founded in 2010 on Bypass Head Balloki Road in Mor Khunda, Hussain Marble Factory has grown into the leading natural stone and ceiling material manufacturer in District Nankana Sahib.",
+    "text2": "From precision onsite marble cutting and crafting our signature 4x4 marble flower medallions and stone pools to casting fresh A-grade gypsum ceiling tiles in our own workshop, we deliver complete floor-to-ceiling solutions with computerized digital billing.",
+    "image": ""
+  },
+  "beforeAfter": {
+    "beforeImage": "",
+    "afterImage": "",
+    "beforeColor": "linear-gradient(135deg, #6e5a44, #8b7355, #4e3f30)",
+    "afterColor": "linear-gradient(135deg, #f7f5f0, #ffffff, #e5dec9)"
+  },
+  "collections": [
+    {
+      "name": "Premium Natural Marble",
+      "type": "Flooring & Stairs",
+      "price": "Rs. 180/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #e8e8e8, #f7f7f7, #cfcfcf)",
+      "desc": "Authentic Ziarat White, Sunny Grey, and Badal marble slabs sourced for natural veining and lifelong durability."
+    },
+    {
+      "name": "High-Grade Granite",
+      "type": "Kitchens & Commercial",
+      "price": "Rs. 250/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #2b2b2b, #161616, #3c311a)",
+      "desc": "Heat- and scratch-resistant speckled black and gold granite slabs built for heavy-duty countertops and steps."
+    },
+    {
+      "name": "Ceramic Floor & Wall Tiles",
+      "type": "Modern Interiors",
+      "price": "Rs. 85/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #d8c8ae, #f5efe6, #e6dccb)",
+      "desc": "Durable ceramic tiles in matte and glossy finishes for living rooms, kitchens, and washrooms."
+    },
+    {
+      "name": "A-Grade Gypsum Ceiling Tiles",
+      "type": "In-House Molded",
+      "price": "Rs. 95/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #ffffff, #eaf3f7, #d6e7ef)",
+      "desc": "Freshly cast 2x2 ft decorative gypsum ceiling panels manufactured daily in our Mor Khunda workshop."
+    },
+    {
+      "name": "Pure A-Grade Gypsum Powder",
+      "type": "Ceiling & Plaster",
+      "price": "Rs. 1,200/bag",
+      "image": "",
+      "color": "linear-gradient(135deg, #fcfcfc, #efefef, #dedede)",
+      "desc": "Finely milled pure white gypsum powder for smooth false ceiling finishing and cornice moldings."
+    },
+    {
+      "name": "4x4 Custom Marble Flower & Stone Pool",
+      "type": "Signature Crafting",
+      "price": "Rs. 9,000/piece",
+      "image": "",
+      "color": "linear-gradient(135deg, #8B6914, #d4af37, #f5edd6)",
+      "desc": "Precision-cut 4x4 ft geometric marble flower medallions and custom stone pools crafted to order."
+    }
+  ],
+  "products": [
+    {
+      "name": "Ziarat White Marble Slabs",
+      "type": "Natural Marble",
+      "sku": "2x4 Ft / 18mm",
+      "badge": "Top Seller",
+      "price": "Rs. 180/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #ececec, #ffffff, #dcdcdc)",
+      "desc": "Mirror-polished white marble slabs ideal for main halls, bedrooms, and staircase treads."
+    },
+    {
+      "name": "Black & Gold Granite Countertop",
+      "type": "Kitchen & Stairs",
+      "sku": "20mm Polished",
+      "badge": "Heavy Duty",
+      "price": "Rs. 250/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #232323, #121212, #3a3018)",
+      "desc": "Dense, scratch-proof granite slabs cut to exact kitchen shelf and staircase step dimensions."
+    },
+    {
+      "name": "4x4 Custom Marble Flower Medallion",
+      "type": "Signature Art",
+      "sku": "4x4 Ft Inlay",
+      "badge": "Artisan Craft",
+      "price": "Rs. 9,000/piece",
+      "image": "",
+      "color": "linear-gradient(135deg, #c9a961, #e4c97e, #f5f0e8)",
+      "desc": "Hand-assembled geometric marble flower centerpiece crafted in our Mor Khunda studio."
+    },
+    {
+      "name": "Molded Gypsum Ceiling Sheets (2x2)",
+      "type": "False Ceiling",
+      "sku": "2x2 Ft Board",
+      "badge": "Fresh Batch",
+      "price": "Rs. 95/sqft",
+      "image": "",
+      "color": "linear-gradient(135deg, #f8fbfd, #e6f0f5, #ffffff)",
+      "desc": "In-house cast A-grade gypsum ceiling tiles offering crisp edges and superior heat insulation."
+    }
+  ],
+  "services": [
+    {
+      "icon": "fas fa-cut",
+      "title": "Precision Cutting & Mirror Polishing",
+      "desc": "Expert onsite marble and granite cutting, custom 4x4 stone pool fabrication, and multi-stage mirror polishing."
+    },
+    {
+      "icon": "fas fa-layer-group",
+      "title": "In-House Gypsum Ceiling Production",
+      "desc": "Freshly molded A-grade gypsum ceiling sheets and pure gypsum powder produced daily with zero middleman markup."
+    },
+    {
+      "icon": "fas fa-truck",
+      "title": "Local Delivery & Installation",
+      "desc": "Fast factory-to-site delivery across Mor Khunda, Bucheki, Manawala, Mandi Faizabad, Surab Kalan, and Surab Khurd."
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Ziarat White Hall Flooring",
+      "category": "Mor Khunda Project",
+      "image": "",
+      "color": "linear-gradient(135deg, #e2e2e2, #ffffff, #cccccc)"
+    },
+    {
+      "title": "4x4 Custom Marble Medallion",
+      "category": "Signature Inlay",
+      "image": "",
+      "color": "linear-gradient(135deg, #8B6914, #d4af37, #2b2416)"
+    },
+    {
+      "title": "A-Grade Gypsum Drying Racks",
+      "category": "In-House Manufacturing",
+      "image": "",
+      "color": "linear-gradient(135deg, #2c5364, #203a43, #0f2027)"
+    },
+    {
+      "title": "Black & Gold Kitchen Granite",
+      "category": "Bucheki Residence",
+      "image": "",
+      "color": "linear-gradient(135deg, #232526, #414345, #181818)"
+    },
+    {
+      "title": "Custom 4x4 Stone Pool",
+      "category": "Outdoor & Courtyard",
+      "image": "",
+      "color": "linear-gradient(135deg, #4b6cb7, #182848, #2b4c7e)"
+    },
+    {
+      "title": "Bulk Marble & Granite Shed",
+      "category": "Live Factory Yard",
+      "image": "",
+      "color": "linear-gradient(135deg, #603813, #b29f94, #3d2b1f)"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "We sourced Ziarat White marble and 2x2 gypsum ceiling tiles for our entire house from Hussain Marble Factory. Direct factory rates and computerized billing saved us thousands.",
+      "author": "Haji Muhammad Tariq",
+      "role": "Homeowner — Mor Khunda"
+    },
+    {
+      "quote": "As a local contractor working in Bucheki and Manawala, their ready stock of marble slabs, granite steps, and gypsum sheets ensures our sites never stop waiting for material.",
+      "author": "Ustad Bashir Ahmad",
+      "role": "Building Contractor — Bucheki"
+    },
+    {
+      "quote": "Their 4x4 custom marble flower medallion became the centerpiece of our drawing room. Clean cutting, sharp joints, and mirror-like polish.",
+      "author": "Dr. Kamran Yousaf",
+      "role": "Villa Project — Mandi Faizabad"
+    }
+  ],
+  "contact": {
+    "address": "Bypass Head Balloki Road (7RX3+PX6), Mor Khunda, District Nankana Sahib",
+    "phone": "0304 4847750",
+    "phoneSecondary": "0308 4472182",
+    "email": "info@hussainmarble.store"
+  }
+}
